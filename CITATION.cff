@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the dissertation below."
+title: "Leakage-controlled evaluation of a financial machine-learning pipeline on electricity forward prices"
+abstract: >-
+  The code evaluates, out of sample, a pipeline taken from the financial
+  machine-learning literature on the year-ahead (A+1) forward contract of the
+  Brazilian electricity market. It is written so that the same evaluation can be
+  run on any forward price series accompanied by daily system fundamentals, once
+  the inputs follow the schema of data/DATA_DICTIONARY.md and the design
+  constants of the Config class in code/pipeline.py are adapted.
+type: software
+license: MIT
+authors:
+  - family-names: "Gordiano Ramos"
+    given-names: "Felipe"
+    orcid: "https://orcid.org/0009-0008-0470-8213"
+version: "1.0.0"
+doi: "10.5281/zenodo.23486654"
+date-released: "2026-10-20"
+url: "https://doi.org/10.5281/zenodo.23486654"
+repository-code: "https://github.com/ledegenbtc/ldp-energy"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.23486654"
+    description: "Version 1.0.0 on Zenodo, the version used in the dissertation"
+  - type: doi
+    value: "10.5281/zenodo.23486653"
+    description: "Concept DOI on Zenodo, which covers all versions"
+keywords:
+  - "Electricity forward prices"
+  - "Machine learning"
+  - "Overfitting"
+  - "Purged cross-validation"
+  - "Fractional differencing"
+  - "Brazil"
+preferred-citation:
+  type: thesis
+  thesis-type: "Master's dissertation"
+  title: "Eventos candidatos à transição de regime no mercado forward de energia elétrica brasileiro: uma avaliação quantitativa baseada em fundamentos do sistema hidrotérmico"
+  year: 2026
+  institution:
+    name: "Universidade Federal de Santa Catarina"
+    city: "Florianópolis"
+    country: BR
+  authors:
+    - family-names: "Gordiano Ramos"
+      given-names: "Felipe"
+      orcid: "https://orcid.org/0009-0008-0470-8213"

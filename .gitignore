@@ -1,0 +1,15 @@
+# Bytecode do Python
+__pycache__/
+*.pyc
+
+# Saídas das rodadas e planilhas de entrada nunca vão para o repositório
+results/
+*.xlsx
+
+# Arquivos do sistema e ambientes virtuais
+.DS_Store
+.venv/
+venv/
+
+# Pasta montada pela ferramenta do autor que prepara o pacote público
+release/
